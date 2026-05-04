@@ -206,38 +206,20 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-# Node.js and Vite
-node_modules/
-dist/
-dist-ssr/
-*.local
-.npm/
+# Ignore everything in the root by default
+/*
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# But allow these specific files and folders
+!/frontend/
+!.gitignore
+!/README.md
+!/LICENSE
 
-# Project specific
-incidents_index.bin
-incidents_mapping.pkl
-*.db
-*.sqlite3
-frontend/.env
-services/*/.env
-
-# Backend files (to not push to repo)
-services/
-utils/
-apply_and_run.py
-database.py
-embedding.py
-main.py
-requirements.txt
-start_backend.bat
-start_frontend.bat
-RUN_IN_VSCODE.md
+# Note: The rules above mean nothing else will be pushed.
+# Normal frontend ignores still apply inside the frontend folder:
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+/frontend/*.local
+/frontend/.npm/
+/frontend/.env
