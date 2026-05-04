@@ -93,8 +93,8 @@ function TopBar({ goHome }) {
         {/* Left — logo + title */}
         <div className="topbarLeft">
           <button className="logoWrap" onClick={goHome} title="Home">
-            <img src="/zs-logo.svg" alt="ZS" className="zsLogo"
-              onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+            {/* <img src="/zs-logo.svg" alt="ZS" className="zsLogo"
+              onError={(e) => { e.currentTarget.style.display = 'none'; }} /> */}
           </button>
           <span className="employeeCenter">Employee Center</span>
         </div>
